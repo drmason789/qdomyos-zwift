@@ -363,6 +363,38 @@ Wil je de vereiste voorzieningen inschakelen?</translation>
         <source>Give load control back to the app</source>
         <translation>Geeft de besturing van de belasting terug aan de app</translation>
     </message>
+    <message>
+        <source>Tile size</source>
+        <translation>Tegelgrootte</translation>
+    </message>
+    <message>
+        <source>Tiles per row: %1</source>
+        <translation>Tegels per rij: %1</translation>
+    </message>
+    <message>
+        <source>Larger tiles</source>
+        <translation>Grotere tegels</translation>
+    </message>
+    <message>
+        <source>Smaller tiles</source>
+        <translation>Kleinere tegels</translation>
+    </message>
+    <message>
+        <source>Available tiles</source>
+        <translation>Beschikbare tegels</translation>
+    </message>
+    <message>
+        <source>Tap a tile to add it at the end</source>
+        <translation>Tik op een tegel om hem achteraan toe te voegen</translation>
+    </message>
+    <message>
+        <source>Add tile: %1</source>
+        <translation>Tegel toevoegen: %1</translation>
+    </message>
+    <message>
+        <source>Remove tile: %1</source>
+        <translation>Tegel verwijderen: %1</translation>
+    </message>
 </context>
 <context>
     <name>HomeForm.ui</name>
@@ -1187,6 +1219,14 @@ Wil je de QZ-instellingen bijwerken?</translation>
     <message>
         <source>Coach S connected!</source>
         <translation>Coach S verbonden!</translation>
+    </message>
+    <message>
+        <source>Shimano Di2 Connected!</source>
+        <translation>Shimano Di2 verbonden!</translation>
+    </message>
+    <message>
+        <source>Kingsmith treadmill Bluetooth service unavailable. Retrying connection; if the problem persists, restart the treadmill.</source>
+        <translation>De Bluetooth-service van de Kingsmith-loopband is niet beschikbaar. Er wordt opnieuw geprobeerd verbinding te maken; start de loopband opnieuw op als het probleem aanhoudt.</translation>
     </message>
 </context>
 <context>
@@ -2237,6 +2277,25 @@ Wil je de QZ-instellingen bijwerken?</translation>
         <translation>Doelhelling</translation>
     </message>
     <message>
+        <source>Heart Rate Distribution</source>
+        <translation>Hartslagverdeling</translation>
+    </message>
+    <message>
+        <source>Power Curve</source>
+        <extracomment>Chart title: the best average power the user held for 5 seconds, 1 minute, 20 minutes and so on.</extracomment>
+        <translation>Vermogenscurve</translation>
+    </message>
+    <message>
+        <source>{value} s</source>
+        <extracomment>Duration on the power curve axis, for example &quot;15 s&quot;. Keep {value}.</extracomment>
+        <translation>{value} s</translation>
+    </message>
+    <message>
+        <source>{value} min</source>
+        <extracomment>Duration on the power curve axis, for example &quot;20 min&quot;. Keep {value}.</extracomment>
+        <translation>{value} min</translation>
+    </message>
+    <message>
         <source>Peloton Workout in progress!</source>
         <translation>Peloton-training bezig!</translation>
     </message>
@@ -2637,6 +2696,10 @@ Wil je de QZ-instellingen bijwerken?</translation>
     <message>
         <source>Interval {number}, {field}: {error}</source>
         <translation>Interval {number}, {field}: {error}</translation>
+    </message>
+    <message>
+        <source>Total Elevation Gain</source>
+        <translation>Totaal aantal hoogtemeters</translation>
     </message>
 </context>
 <context>
@@ -3641,6 +3704,25 @@ Bij de eerste start kan dit even duren.</translation>
         <translation>Klimmen</translation>
     </message>
     <message>
+        <source>Sprint</source>
+        <translation>Sprinten</translation>
+    </message>
+    <message>
+        <source>Gear +</source>
+        <extracomment>Button tile on the home page: one virtual gear up</extracomment>
+        <translation>Versnelling +</translation>
+    </message>
+    <message>
+        <source>Gear -</source>
+        <extracomment>Button tile on the home page: one virtual gear down</extracomment>
+        <translation>Versnelling -</translation>
+    </message>
+    <message>
+        <source>ERG MODE</source>
+        <extracomment>Button tile on the home page: turns the ERG mode (the trainer holds the target power) on and off</extracomment>
+        <translation>ERG-MODUS</translation>
+    </message>
+    <message>
         <source>Power Avg</source>
         <translation>Vermogensmiddeling</translation>
     </message>
@@ -3667,6 +3749,39 @@ Bij de eerste start kan dit even duren.</translation>
     <message>
         <source>Step Count</source>
         <translation>Stappen</translation>
+    </message>
+    <message>
+        <source>Heat Zone %1</source>
+        <extracomment>Tile title: time spent in heat zone %1, from a CORE body temperature sensor</extracomment>
+        <translation>Hittezone %1</translation>
+    </message>
+    <message>
+        <source>Core Temp</source>
+        <extracomment>Tile title: core body temperature, from a CORE sensor</extracomment>
+        <translation>Kerntemp.</translation>
+    </message>
+    <message>
+        <source>HR Zone %1</source>
+        <extracomment>Tile title: time spent in heart rate zone %1 only</extracomment>
+        <translation>Hartslagzone %1</translation>
+    </message>
+    <message>
+        <source>HR Zone %1+</source>
+        <extracomment>Tile title: time spent in heart rate zone %1 and in the zones above it</extracomment>
+        <translation>Hartslagzone %1+</translation>
+    </message>
+    <message>
+        <source>Stroke Rate</source>
+        <translation>Slagfrequentie</translation>
+    </message>
+    <message>
+        <source>Sequence</source>
+        <extracomment>Tile title on a jump rope: jumps in a row without a miss</extracomment>
+        <translation>Sprongen op rij</translation>
+    </message>
+    <message>
+        <source>Jumps Count</source>
+        <translation>Sprongen</translation>
     </message>
     <message>
         <source>Stop</source>
@@ -3724,7 +3839,7 @@ Bij de eerste start kan dit even duren.</translation>
     </message>
     <message>
         <source>N/A</source>
-        <translation>n.v.t.</translation>
+        <translation type="vanished">n.v.t.</translation>
     </message>
     <message>
         <source>, speed </source>
@@ -3904,6 +4019,22 @@ Bij de eerste start kan dit even duren.</translation>
         <translation>snelheid gewijzigd naar </translation>
     </message>
     <message>
+        <source>Start pressed</source>
+        <extracomment>Text-to-speech: spoken when the workout is started or resumed with the Start button.</extracomment>
+        <translation>Startknop ingedrukt</translation>
+    </message>
+    <message>
+        <source>Stop pressed</source>
+        <extracomment>Text-to-speech: spoken when the workout is stopped with the Stop button.</extracomment>
+        <translation>Stopknop ingedrukt</translation>
+    </message>
+    <message>
+        <source>en</source>
+        <comment>TTS voice language</comment>
+        <extracomment>Text-to-speech: not a word to translate - the code of the language of this translation, such as &quot;de&quot;, &quot;pt_BR&quot; or &quot;zh_CN&quot;. The voice that reads the translated texts aloud is chosen by it.</extracomment>
+        <translation>nl</translation>
+    </message>
+    <message>
         <source>Files of a previous installation restored: %1.</source>
         <translation>Bestanden hersteld: %1.</translation>
     </message>
@@ -4040,6 +4171,56 @@ Bij de eerste start kan dit even duren.</translation>
     <message>
         <source>Android allows 5 Bluetooth searches in 30 s, the next one starts in %1 s</source>
         <translation>Android staat 5 Bluetooth-zoekacties per 30 s toe, de volgende start over %1 s</translation>
+    </message>
+    <message>
+        <source>paused</source>
+        <extracomment>Android notification: the workout is paused (title: machine name, state, time)</extracomment>
+        <translation>gepauzeerd</translation>
+    </message>
+    <message>
+        <source>stopped</source>
+        <extracomment>Android notification: the workout is stopped (title: machine name, state, time)</extracomment>
+        <translation>gestopt</translation>
+    </message>
+    <message>
+        <source>in progress</source>
+        <extracomment>Android notification: the workout is going on (title: machine name, state; the system shows the time)</extracomment>
+        <translation>bezig</translation>
+    </message>
+    <message>
+        <source>%1 W</source>
+        <extracomment>Android notification: power, %1 is the number</extracomment>
+        <translation>%1 W</translation>
+    </message>
+    <message>
+        <source>%1 bpm</source>
+        <extracomment>Android notification: heart rate, %1 is the number</extracomment>
+        <translation>%1 bpm</translation>
+    </message>
+    <message>
+        <source>%1 mph</source>
+        <extracomment>Android notification: speed in miles per hour, %1 is the number</extracomment>
+        <translation>%1 mph</translation>
+    </message>
+    <message>
+        <source>%1 km/h</source>
+        <extracomment>Android notification: speed in kilometers per hour, %1 is the number</extracomment>
+        <translation>%1 km/u</translation>
+    </message>
+    <message>
+        <source>%1 mi</source>
+        <extracomment>Android notification: distance in miles, %1 is the number</extracomment>
+        <translation>%1 mi</translation>
+    </message>
+    <message>
+        <source>%1 km</source>
+        <extracomment>Android notification: distance in kilometers, %1 is the number</extracomment>
+        <translation>%1 km</translation>
+    </message>
+    <message>
+        <source>Paused</source>
+        <extracomment>Android 16 Live Update: the status bar chip while the workout is paused. At most 7 characters, else the chip shows only the icon</extracomment>
+        <translation>Pauze</translation>
     </message>
     <message>
         <source>Odometer (m)</source>
@@ -4613,7 +4794,7 @@ Geef in het volgende venster toegang tot de QZ-map.</translation>
     </message>
     <message>
         <source>Lock tiles</source>
-        <translation>Tegels vergrendelen</translation>
+        <translation type="vanished">Tegels vergrendelen</translation>
     </message>
     <message>
         <source>Disable auto resistance</source>
@@ -4942,6 +5123,10 @@ Mag QZ deze waarde wijzigen?
     <message>
         <source>Rower</source>
         <translation>Roeimachine</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>Gereed</translation>
     </message>
 </context>
 <context>
@@ -5323,6 +5508,102 @@ Mag QZ deze waarde wijzigen?
     <message>
         <source>Settings reset: %1</source>
         <translation>Instellingen gereset: %1</translation>
+    </message>
+    <message>
+        <source>Heart Rate Distribution Chart Position</source>
+        <translation>Positie van hartslagverdelingsgrafiek</translation>
+    </message>
+    <message>
+        <source>Power Curve Chart Position</source>
+        <translation>Positie van vermogenscurvegrafiek</translation>
+    </message>
+    <message>
+        <source>Pace Chart Position</source>
+        <translation>Positie van tempografiek</translation>
+    </message>
+    <message>
+        <source>Elevation</source>
+        <translation>Hoogtemeters</translation>
+    </message>
+    <message>
+        <source>Calories</source>
+        <translation>Calorieën</translation>
+    </message>
+    <message>
+        <source>Odometer</source>
+        <translation>Totale afstand</translation>
+    </message>
+    <message>
+        <source>Resistance</source>
+        <translation>Weerstand</translation>
+    </message>
+    <message>
+        <source>Watt</source>
+        <translation>Vermogen</translation>
+    </message>
+    <message>
+        <source>Weight Loss</source>
+        <translation>Gewichtsverlies</translation>
+    </message>
+    <message>
+        <source>AVG Watt</source>
+        <translation>Gem. vermogen</translation>
+    </message>
+    <message>
+        <source>FTP</source>
+        <translation>FTP</translation>
+    </message>
+    <message>
+        <source>Fan</source>
+        <translation>Ventilator</translation>
+    </message>
+    <message>
+        <source>Jouls</source>
+        <translation>Arbeid (kJ)</translation>
+    </message>
+    <message>
+        <source>Lap Elapsed</source>
+        <translation>Rondetijd</translation>
+    </message>
+    <message>
+        <source>Elapsed</source>
+        <translation>Verstreken</translation>
+    </message>
+    <message>
+        <source>Moving Time</source>
+        <translation>Bewegingstijd</translation>
+    </message>
+    <message>
+        <source>Peloton Offset</source>
+        <translation>Peloton-tijdcorrectie</translation>
+    </message>
+    <message>
+        <source>Date Time</source>
+        <translation>Tijd</translation>
+    </message>
+    <message>
+        <source>Target Resistance</source>
+        <translation>Doelweerstand</translation>
+    </message>
+    <message>
+        <source>Target Peloton Resistance</source>
+        <translation>Peloton-doelweerstand</translation>
+    </message>
+    <message>
+        <source>Target Cadence</source>
+        <translation>Doelcadans</translation>
+    </message>
+    <message>
+        <source>Target Power</source>
+        <translation>Doelvermogen</translation>
+    </message>
+    <message>
+        <source>Gear</source>
+        <translation>Versnelling</translation>
+    </message>
+    <message>
+        <source>Watt/Kg</source>
+        <translation>Watt/kg</translation>
     </message>
     <message>
         <source>Reset all</source>
@@ -6278,6 +6559,18 @@ Mag QZ deze waarde wijzigen?
         <translation>Op de pagina Grafieken, in de livegrafiek van het hoofdscherm en in de grafieken van de trainingsmail worden de lijnen voor vermogen, cadans en snelheid getekend als voortschrijdend gemiddelde over het gekozen venster in plaats van de ruwe waarden per seconde. In de livegrafiek is het het gemiddelde van de laatste seconden tot en met elk punt. Auto: 3 seconden tijdens de training; na Stop 3 seconden plus 2 voor elk volledig halfuur van de training, tot 15. Gemiddelden, maxima, zones, de vermogensverdeling en het FIT-bestand gebruiken nog steeds de ruwe waarden. Standaard is Uit.</translation>
     </message>
     <message>
+        <source>Heart Rate Distribution</source>
+        <translation>Hartslagverdeling</translation>
+    </message>
+    <message>
+        <source>Power Curve</source>
+        <translation>Vermogenscurve</translation>
+    </message>
+    <message>
+        <source>Pace</source>
+        <translation>Tempo</translation>
+    </message>
+    <message>
         <source>iOS Live Activity Left Metric:</source>
         <translation>Linker waarde Live Activity (iOS):</translation>
     </message>
@@ -6288,6 +6581,14 @@ Mag QZ deze waarde wijzigen?
     <message>
         <source>iOS only: choose which two metrics are shown in the compact Dynamic Island bar for Live Activities. Default is Heart Rate on the left and Watt on the right.</source>
         <translation>Alleen iOS: kies welke twee waarden in de compacte Dynamic Island-balk voor Live Activities worden getoond. Standaard: hartslag links en vermogen rechts.</translation>
+    </message>
+    <message>
+        <source>Android Live Update Metric:</source>
+        <translation>Live Update-meetwaarde (Android):</translation>
+    </message>
+    <message>
+        <source>Android 16 and newer: the metric shown in the status bar chip of the QZ notification during a workout. Without a value (for example no heart rate sensor) the chip shows the workout time. Default is Heart Rate.</source>
+        <translation>Android 16 en nieuwer: de meetwaarde in de chip van de QZ-melding in de statusbalk tijdens een training. Zonder waarde (bijvoorbeeld zonder hartslagsensor) toont de chip de trainingstijd. Standaard is hartslag.</translation>
     </message>
     <message>
         <source>UI Themes</source>
@@ -8577,6 +8878,14 @@ Standaard: A = -0.96, B = 1.33</translation>
         <translation>Flow Fitness Runner DTM2000i</translation>
     </message>
     <message>
+        <source>FitShow Rower</source>
+        <translation>FitShow-roeitrainer</translation>
+    </message>
+    <message>
+        <source>Use the proprietary FitShow rower protocol for devices whose name starts with FS-. This takes precedence over other FS- device options.</source>
+        <translation>Gebruik het bedrijfseigen FitShow-protocol voor roeitrainers voor apparaten waarvan de naam met FS- begint. Deze instelling heeft voorrang op andere opties voor FS-apparaten.</translation>
+    </message>
+    <message>
         <source>WaterRower USB</source>
         <translation>WaterRower USB</translation>
     </message>
@@ -9048,6 +9357,42 @@ Standaard: A = -0.96, B = 1.33</translation>
     <message>
         <source>Select the same sequential gearing profile as in Rouvy.</source>
         <translation>Selecteer hetzelfde sequentiële schakelprofiel als in Rouvy.</translation>
+    </message>
+    <message>
+        <source>Use Zwift Right Controller Only</source>
+        <translation>Alleen rechter Zwift-controller gebruiken</translation>
+    </message>
+    <message>
+        <source>Doesn&apos;t require a Zwift unlock.</source>
+        <translation>Geen Zwift-ontgrendeling nodig.</translation>
+    </message>
+    <message>
+        <source>Wear OS Watch Heart Rate Sleeps Between Workouts</source>
+        <translation>Hartslagmeting op Wear OS-horloge pauzeren tussen trainingen</translation>
+    </message>
+    <message>
+        <source>With the QZ app on a Wear OS watch, the watch measures heart rate only during a workout and sleeps in between, which saves its battery. Turn off to keep it measuring whenever QZ is open on the phone, for example for workouts where the equipment reports no speed or cadence.</source>
+        <translation>Met de QZ-app op een Wear OS-horloge meet het horloge je hartslag alleen tijdens een training. Tussen trainingen pauzeert de meting om de batterij te sparen. Zet deze optie uit om te blijven meten zolang QZ op je telefoon openstaat, bijvoorbeeld als het trainingsapparaat geen snelheid of cadans doorgeeft.</translation>
+    </message>
+    <message>
+        <source>Shimano Di2 Options</source>
+        <translation>Shimano Di2-opties</translation>
+    </message>
+    <message>
+        <source>Shimano Di2 (D-FLY)</source>
+        <translation>Shimano Di2 (D-FLY)</translation>
+    </message>
+    <message>
+        <source>Use your Di2 hood buttons to change gears on QZ. In E-TUBE Project, assign one button to D-FLY Ch1 (gear up) and one to D-FLY Ch2 (gear down), then close E-TUBE so the derailleur is free to connect.</source>
+        <translation>Gebruik de Di2-knoppen op de remgrepen om in QZ te schakelen. Wijs in E-TUBE Project de ene knop toe aan D-FLY Ch1 (opschakelen) en de andere aan D-FLY Ch2 (terugschakelen). Sluit daarna E-TUBE zodat de derailleur verbinding kan maken.</translation>
+    </message>
+    <message>
+        <source>Swap Ch1 / Ch2</source>
+        <translation>Ch1 en Ch2 omwisselen</translation>
+    </message>
+    <message>
+        <source>Ch1 becomes gear down and Ch2 gear up.</source>
+        <translation>Ch1 schakelt terug en Ch2 schakelt op.</translation>
     </message>
 </context>
 <context>

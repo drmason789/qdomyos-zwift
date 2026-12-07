@@ -363,6 +363,38 @@ Gerekli hizmetleri açmak ister misiniz?</translation>
         <source>Give load control back to the app</source>
         <translation>Yük kontrolünü uygulamaya geri verir</translation>
     </message>
+    <message>
+        <source>Tile size</source>
+        <translation>Kutucuk boyutu</translation>
+    </message>
+    <message>
+        <source>Tiles per row: %1</source>
+        <translation>Satır başına kutucuk: %1</translation>
+    </message>
+    <message>
+        <source>Larger tiles</source>
+        <translation>Daha büyük kutucuklar</translation>
+    </message>
+    <message>
+        <source>Smaller tiles</source>
+        <translation>Daha küçük kutucuklar</translation>
+    </message>
+    <message>
+        <source>Available tiles</source>
+        <translation>Eklenebilecek kutucuklar</translation>
+    </message>
+    <message>
+        <source>Tap a tile to add it at the end</source>
+        <translation>Sona eklemek için bir kutucuğa dokunun</translation>
+    </message>
+    <message>
+        <source>Add tile: %1</source>
+        <translation>Kutucuk ekle: %1</translation>
+    </message>
+    <message>
+        <source>Remove tile: %1</source>
+        <translation>Kutucuğu kaldır: %1</translation>
+    </message>
 </context>
 <context>
     <name>HomeForm.ui</name>
@@ -1187,6 +1219,14 @@ QZ ayarları güncellensin mi?</translation>
     <message>
         <source>Coach S connected!</source>
         <translation>Coach S bağlandı!</translation>
+    </message>
+    <message>
+        <source>Shimano Di2 Connected!</source>
+        <translation>Shimano Di2 bağlandı!</translation>
+    </message>
+    <message>
+        <source>Kingsmith treadmill Bluetooth service unavailable. Retrying connection; if the problem persists, restart the treadmill.</source>
+        <translation>Kingsmith koşu bandının Bluetooth hizmeti kullanılamıyor. Bağlantı yeniden deneniyor; sorun devam ederse koşu bandını yeniden başlatın.</translation>
     </message>
 </context>
 <context>
@@ -2237,6 +2277,25 @@ QZ ayarları güncellensin mi?</translation>
         <translation>Hedef eğim</translation>
     </message>
     <message>
+        <source>Heart Rate Distribution</source>
+        <translation>Nabız dağılımı</translation>
+    </message>
+    <message>
+        <source>Power Curve</source>
+        <extracomment>Chart title: the best average power the user held for 5 seconds, 1 minute, 20 minutes and so on.</extracomment>
+        <translation>Güç eğrisi</translation>
+    </message>
+    <message>
+        <source>{value} s</source>
+        <extracomment>Duration on the power curve axis, for example &quot;15 s&quot;. Keep {value}.</extracomment>
+        <translation>{value} sn</translation>
+    </message>
+    <message>
+        <source>{value} min</source>
+        <extracomment>Duration on the power curve axis, for example &quot;20 min&quot;. Keep {value}.</extracomment>
+        <translation>{value} dk</translation>
+    </message>
+    <message>
         <source>Peloton Workout in progress!</source>
         <translation>Peloton antrenmanı sürüyor!</translation>
     </message>
@@ -2637,6 +2696,10 @@ QZ ayarları güncellensin mi?</translation>
     <message>
         <source>Interval {number}, {field}: {error}</source>
         <translation>Aralık {number}, {field}: {error}</translation>
+    </message>
+    <message>
+        <source>Total Elevation Gain</source>
+        <translation>Toplam irtifa kazanımı</translation>
     </message>
 </context>
 <context>
@@ -3641,6 +3704,25 @@ This may take a few moments on first startup.</source>
         <translation>Tırmanış</translation>
     </message>
     <message>
+        <source>Sprint</source>
+        <translation>Sprint</translation>
+    </message>
+    <message>
+        <source>Gear +</source>
+        <extracomment>Button tile on the home page: one virtual gear up</extracomment>
+        <translation>Vites +</translation>
+    </message>
+    <message>
+        <source>Gear -</source>
+        <extracomment>Button tile on the home page: one virtual gear down</extracomment>
+        <translation>Vites -</translation>
+    </message>
+    <message>
+        <source>ERG MODE</source>
+        <extracomment>Button tile on the home page: turns the ERG mode (the trainer holds the target power) on and off</extracomment>
+        <translation>ERG MODU</translation>
+    </message>
+    <message>
         <source>Power Avg</source>
         <translation>Güç ortalaması</translation>
     </message>
@@ -3667,6 +3749,39 @@ This may take a few moments on first startup.</source>
     <message>
         <source>Step Count</source>
         <translation>Adım sayısı</translation>
+    </message>
+    <message>
+        <source>Heat Zone %1</source>
+        <extracomment>Tile title: time spent in heat zone %1, from a CORE body temperature sensor</extracomment>
+        <translation>Isı bölgesi %1</translation>
+    </message>
+    <message>
+        <source>Core Temp</source>
+        <extracomment>Tile title: core body temperature, from a CORE sensor</extracomment>
+        <translation>İç sıcaklık</translation>
+    </message>
+    <message>
+        <source>HR Zone %1</source>
+        <extracomment>Tile title: time spent in heart rate zone %1 only</extracomment>
+        <translation>Nabız bölgesi %1</translation>
+    </message>
+    <message>
+        <source>HR Zone %1+</source>
+        <extracomment>Tile title: time spent in heart rate zone %1 and in the zones above it</extracomment>
+        <translation>Nabız bölgesi %1+</translation>
+    </message>
+    <message>
+        <source>Stroke Rate</source>
+        <translation>Kürek temposu</translation>
+    </message>
+    <message>
+        <source>Sequence</source>
+        <extracomment>Tile title on a jump rope: jumps in a row without a miss</extracomment>
+        <translation>Ardışık atlama</translation>
+    </message>
+    <message>
+        <source>Jumps Count</source>
+        <translation>Atlama sayısı</translation>
     </message>
     <message>
         <source>Stop</source>
@@ -3724,7 +3839,7 @@ This may take a few moments on first startup.</source>
     </message>
     <message>
         <source>N/A</source>
-        <translation>Yok</translation>
+        <translation type="vanished">Yok</translation>
     </message>
     <message>
         <source>, speed </source>
@@ -3904,6 +4019,22 @@ This may take a few moments on first startup.</source>
         <translation>yeni hız </translation>
     </message>
     <message>
+        <source>Start pressed</source>
+        <extracomment>Text-to-speech: spoken when the workout is started or resumed with the Start button.</extracomment>
+        <translation>Başlat düğmesine basıldı</translation>
+    </message>
+    <message>
+        <source>Stop pressed</source>
+        <extracomment>Text-to-speech: spoken when the workout is stopped with the Stop button.</extracomment>
+        <translation>Durdur düğmesine basıldı</translation>
+    </message>
+    <message>
+        <source>en</source>
+        <comment>TTS voice language</comment>
+        <extracomment>Text-to-speech: not a word to translate - the code of the language of this translation, such as &quot;de&quot;, &quot;pt_BR&quot; or &quot;zh_CN&quot;. The voice that reads the translated texts aloud is chosen by it.</extracomment>
+        <translation>tr</translation>
+    </message>
+    <message>
         <source>Files of a previous installation restored: %1.</source>
         <translation>Geri yüklenen dosya: %1.</translation>
     </message>
@@ -4040,6 +4171,56 @@ This may take a few moments on first startup.</source>
     <message>
         <source>Android allows 5 Bluetooth searches in 30 s, the next one starts in %1 s</source>
         <translation>Android 30 s içinde 5 Bluetooth aramasına izin verir, sonraki arama %1 s sonra başlar</translation>
+    </message>
+    <message>
+        <source>paused</source>
+        <extracomment>Android notification: the workout is paused (title: machine name, state, time)</extracomment>
+        <translation>duraklatıldı</translation>
+    </message>
+    <message>
+        <source>stopped</source>
+        <extracomment>Android notification: the workout is stopped (title: machine name, state, time)</extracomment>
+        <translation>durduruldu</translation>
+    </message>
+    <message>
+        <source>in progress</source>
+        <extracomment>Android notification: the workout is going on (title: machine name, state; the system shows the time)</extracomment>
+        <translation>devam ediyor</translation>
+    </message>
+    <message>
+        <source>%1 W</source>
+        <extracomment>Android notification: power, %1 is the number</extracomment>
+        <translation>%1 W</translation>
+    </message>
+    <message>
+        <source>%1 bpm</source>
+        <extracomment>Android notification: heart rate, %1 is the number</extracomment>
+        <translation>%1 bpm</translation>
+    </message>
+    <message>
+        <source>%1 mph</source>
+        <extracomment>Android notification: speed in miles per hour, %1 is the number</extracomment>
+        <translation>%1 mph</translation>
+    </message>
+    <message>
+        <source>%1 km/h</source>
+        <extracomment>Android notification: speed in kilometers per hour, %1 is the number</extracomment>
+        <translation>%1 km/sa</translation>
+    </message>
+    <message>
+        <source>%1 mi</source>
+        <extracomment>Android notification: distance in miles, %1 is the number</extracomment>
+        <translation>%1 mi</translation>
+    </message>
+    <message>
+        <source>%1 km</source>
+        <extracomment>Android notification: distance in kilometers, %1 is the number</extracomment>
+        <translation>%1 km</translation>
+    </message>
+    <message>
+        <source>Paused</source>
+        <extracomment>Android 16 Live Update: the status bar chip while the workout is paused. At most 7 characters, else the chip shows only the icon</extracomment>
+        <translation>Mola</translation>
     </message>
     <message>
         <source>Odometer (m)</source>
@@ -4613,7 +4794,7 @@ Sonraki pencerede QZ klasörüne erişime izin verin.</translation>
     </message>
     <message>
         <source>Lock tiles</source>
-        <translation>Kutucukları kilitle</translation>
+        <translation type="vanished">Kutucukları kilitle</translation>
     </message>
     <message>
         <source>Disable auto resistance</source>
@@ -4942,6 +5123,10 @@ QZ&apos;nin bu değeri değiştirmesine izin verilsin mi?
     <message>
         <source>Rower</source>
         <translation>Kürek makinesi</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>Bitti</translation>
     </message>
 </context>
 <context>
@@ -5323,6 +5508,102 @@ QZ&apos;nin bu değeri değiştirmesine izin verilsin mi?
     <message>
         <source>Settings reset: %1</source>
         <translation>Sıfırlanan ayarlar: %1</translation>
+    </message>
+    <message>
+        <source>Heart Rate Distribution Chart Position</source>
+        <translation>Nabız dağılımı grafiğinin konumu</translation>
+    </message>
+    <message>
+        <source>Power Curve Chart Position</source>
+        <translation>Güç eğrisi grafiğinin konumu</translation>
+    </message>
+    <message>
+        <source>Pace Chart Position</source>
+        <translation>Tempo grafiğinin konumu</translation>
+    </message>
+    <message>
+        <source>Elevation</source>
+        <translation>Toplam tırmanış</translation>
+    </message>
+    <message>
+        <source>Calories</source>
+        <translation>Kalori</translation>
+    </message>
+    <message>
+        <source>Odometer</source>
+        <translation>Toplam mesafe</translation>
+    </message>
+    <message>
+        <source>Resistance</source>
+        <translation>Direnç</translation>
+    </message>
+    <message>
+        <source>Watt</source>
+        <translation>Güç</translation>
+    </message>
+    <message>
+        <source>Weight Loss</source>
+        <translation>Kilo kaybı</translation>
+    </message>
+    <message>
+        <source>AVG Watt</source>
+        <translation>Ort. güç</translation>
+    </message>
+    <message>
+        <source>FTP</source>
+        <translation>FTP</translation>
+    </message>
+    <message>
+        <source>Fan</source>
+        <translation>Fan</translation>
+    </message>
+    <message>
+        <source>Jouls</source>
+        <translation>Enerji (kJ)</translation>
+    </message>
+    <message>
+        <source>Lap Elapsed</source>
+        <translation>Tur süresi</translation>
+    </message>
+    <message>
+        <source>Elapsed</source>
+        <translation>Geçen süre</translation>
+    </message>
+    <message>
+        <source>Moving Time</source>
+        <translation>Hareket süresi</translation>
+    </message>
+    <message>
+        <source>Peloton Offset</source>
+        <translation>Peloton kaydırması</translation>
+    </message>
+    <message>
+        <source>Date Time</source>
+        <translation>Saat</translation>
+    </message>
+    <message>
+        <source>Target Resistance</source>
+        <translation>Hedef direnç</translation>
+    </message>
+    <message>
+        <source>Target Peloton Resistance</source>
+        <translation>Hedef Peloton direnci</translation>
+    </message>
+    <message>
+        <source>Target Cadence</source>
+        <translation>Hedef kadans</translation>
+    </message>
+    <message>
+        <source>Target Power</source>
+        <translation>Hedef güç</translation>
+    </message>
+    <message>
+        <source>Gear</source>
+        <translation>Vites</translation>
+    </message>
+    <message>
+        <source>Watt/Kg</source>
+        <translation>Watt/kg</translation>
     </message>
     <message>
         <source>Reset all</source>
@@ -6278,6 +6559,18 @@ QZ&apos;nin bu değeri değiştirmesine izin verilsin mi?
         <translation>Grafikler sayfasında, ana ekrandaki canlı grafikte ve antrenman e-postasının grafiklerinde güç, kadans ve hız çizgileri saniye saniye ham değerler yerine seçilen pencere üzerinden hareketli ortalama olarak çizilir. Canlı grafikte bu, her noktaya kadar (nokta dahil) son saniyelerin ortalamasıdır. Otomatik: antrenman sırasında 3 saniye; Durdur&apos;dan sonra 3 saniye ve antrenmanın her tam 30 dakikası için 2 saniye daha, en fazla 15. Ortalamalar, maksimumlar, bölgeler, güç dağılımı ve FIT dosyası yine ham değerleri kullanır. Varsayılan: Kapalı.</translation>
     </message>
     <message>
+        <source>Heart Rate Distribution</source>
+        <translation>Nabız dağılımı</translation>
+    </message>
+    <message>
+        <source>Power Curve</source>
+        <translation>Güç eğrisi</translation>
+    </message>
+    <message>
+        <source>Pace</source>
+        <translation>Tempo</translation>
+    </message>
+    <message>
         <source>iOS Live Activity Left Metric:</source>
         <translation>Canlı Etkinlik sol değeri (iOS):</translation>
     </message>
@@ -6288,6 +6581,14 @@ QZ&apos;nin bu değeri değiştirmesine izin verilsin mi?
     <message>
         <source>iOS only: choose which two metrics are shown in the compact Dynamic Island bar for Live Activities. Default is Heart Rate on the left and Watt on the right.</source>
         <translation>Yalnızca iOS: Canlı Etkinlikler için kompakt Dynamic Island çubuğunda hangi iki değerin gösterileceğini seçin. Varsayılan: solda nabız, sağda güç.</translation>
+    </message>
+    <message>
+        <source>Android Live Update Metric:</source>
+        <translation>Live Update ölçümü (Android):</translation>
+    </message>
+    <message>
+        <source>Android 16 and newer: the metric shown in the status bar chip of the QZ notification during a workout. Without a value (for example no heart rate sensor) the chip shows the workout time. Default is Heart Rate.</source>
+        <translation>Android 16 ve sonrası: antrenman sırasında durum çubuğundaki QZ bildirim çipinde gösterilen ölçüm. Değer yoksa (örneğin nabız sensörü yoksa) çip antrenman süresini gösterir. Varsayılan: nabız.</translation>
     </message>
     <message>
         <source>UI Themes</source>
@@ -8577,6 +8878,14 @@ Varsayılan: A = -0.96, B = 1.33</translation>
         <translation>Flow Fitness Runner DTM2000i</translation>
     </message>
     <message>
+        <source>FitShow Rower</source>
+        <translation>FitShow kürek makinesi</translation>
+    </message>
+    <message>
+        <source>Use the proprietary FitShow rower protocol for devices whose name starts with FS-. This takes precedence over other FS- device options.</source>
+        <translation>Adı FS- ile başlayan cihazlarda FitShow’un tescilli kürek makinesi protokolünü kullanır. Bu ayar, FS- cihazları için diğer seçeneklerden önceliklidir.</translation>
+    </message>
+    <message>
         <source>WaterRower USB</source>
         <translation>WaterRower USB</translation>
     </message>
@@ -8959,7 +9268,7 @@ Varsayılan: A = -0.96, B = 1.33</translation>
     </message>
     <message>
         <source>Use this to enable or disable detection of the Trixter X-Dream Bike. Not supported in iOS.</source>
-        <translation>Trixter X-Dream bisiklet algılamasını etkinleştirir veya devre dışı bırakır. iOS'ta desteklenmez.</translation>
+        <translation>Trixter X-Dream bisiklet algılamasını etkinleştirir veya devre dışı bırakır. iOS&apos;ta desteklenmez.</translation>
     </message>
     <message>
         <source>Initial connection timeout (ms)</source>
@@ -9047,7 +9356,43 @@ Varsayılan: A = -0.96, B = 1.33</translation>
     </message>
     <message>
         <source>Select the same sequential gearing profile as in Rouvy.</source>
-        <translation>Rouvy'dekiyle aynı sıralı vites profilini seçin.</translation>
+        <translation>Rouvy&apos;dekiyle aynı sıralı vites profilini seçin.</translation>
+    </message>
+    <message>
+        <source>Use Zwift Right Controller Only</source>
+        <translation>Yalnızca sağ Zwift kontrolcüsünü kullan</translation>
+    </message>
+    <message>
+        <source>Doesn&apos;t require a Zwift unlock.</source>
+        <translation>Zwift kilidini açmak gerekmez.</translation>
+    </message>
+    <message>
+        <source>Wear OS Watch Heart Rate Sleeps Between Workouts</source>
+        <translation>Antrenmanlar arasında Wear OS saatin kalp atış hızı ölçümünü duraklat</translation>
+    </message>
+    <message>
+        <source>With the QZ app on a Wear OS watch, the watch measures heart rate only during a workout and sleeps in between, which saves its battery. Turn off to keep it measuring whenever QZ is open on the phone, for example for workouts where the equipment reports no speed or cadence.</source>
+        <translation>Wear OS saatte QZ uygulamasını kullanırken saat yalnızca antrenman sırasında kalp atış hızını ölçer ve pil tasarrufu için antrenmanlar arasında ölçümü duraklatır. Örneğin antrenman ekipmanı hız veya kadans verisi göndermiyorsa, telefonda QZ açık olduğu sürece ölçümün devam etmesi için bu seçeneği kapatın.</translation>
+    </message>
+    <message>
+        <source>Shimano Di2 Options</source>
+        <translation>Shimano Di2 seçenekleri</translation>
+    </message>
+    <message>
+        <source>Shimano Di2 (D-FLY)</source>
+        <translation>Shimano Di2 (D-FLY)</translation>
+    </message>
+    <message>
+        <source>Use your Di2 hood buttons to change gears on QZ. In E-TUBE Project, assign one button to D-FLY Ch1 (gear up) and one to D-FLY Ch2 (gear down), then close E-TUBE so the derailleur is free to connect.</source>
+        <translation>QZ&apos;de vites değiştirmek için fren kollarındaki Di2 düğmelerini kullanın. E-TUBE Project&apos;te bir düğmeyi D-FLY Ch1&apos;e (vites yükseltme), diğerini D-FLY Ch2&apos;ye (vites düşürme) atayın. Ardından arka vites değiştiricinin bağlanabilmesi için E-TUBE&apos;u kapatın.</translation>
+    </message>
+    <message>
+        <source>Swap Ch1 / Ch2</source>
+        <translation>Ch1 ile Ch2&apos;nin yerini değiştir</translation>
+    </message>
+    <message>
+        <source>Ch1 becomes gear down and Ch2 gear up.</source>
+        <translation>Ch1 vitesi düşürür, Ch2 vitesi yükseltir.</translation>
     </message>
 </context>
 <context>
